@@ -1,0 +1,28 @@
+Wearable Anomaly Detection — Method Comparison (held-out test set)
+==================================================================
+
+Test samples: 7776 | anomalies: 390 (5.0%)
+
+Method                     Prec  Recall     F1  ROC-AUC  PR-AUC
+------------------------------------------------------------------
+Statistical (z-score)     1.000   0.003  0.005      -       -  
+Isolation Forest          0.303   0.303  0.303    0.913   0.296
+Combined (2+ vote)        0.415   0.195  0.265      -       -  
+Supervised (HGB)          0.994   0.867  0.926    0.987   0.964
+
+Best model: Supervised (HistGradientBoosting) — full report below.
+------------------------------------------------------------------
+              precision    recall  f1-score   support
+
+      Normal       0.99      1.00      1.00      7386
+     Anomaly       0.99      0.87      0.93       390
+
+    accuracy                           0.99      7776
+   macro avg       0.99      0.93      0.96      7776
+weighted avg       0.99      0.99      0.99      7776
+
+Supervised recall by anomaly type (test set):
+  tachycardia    recall=0.935  (n=169)
+  desaturation   recall=1.000  (n=8)
+  fever          recall=0.913  (n=173)
+  stress         recall=0.350  (n=40)

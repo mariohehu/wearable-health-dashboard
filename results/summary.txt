@@ -1,0 +1,11 @@
+Wearable Health Dashboard — Summary
+========================================
+
+days_monitored: 90
+total_readings: 25920
+true_anomaly_rate: 7.0%
+supervised_F1: 0.926
+supervised_ROC_AUC: 0.987
+supervised_PR_AUC: 0.964
+threshold_alerts: 651
+avg_heart_rate: 75.3 bpm
